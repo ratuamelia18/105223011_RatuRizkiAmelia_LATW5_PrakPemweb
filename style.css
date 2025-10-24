@@ -1,0 +1,29 @@
+body {
+    display: grid;
+    background-image: url(backgw5.jpg);
+    grid-template-rows: auto 1fr auto;
+    height: 100vh;
+}
+
+.page-header {
+    background-color: rgb(197, 221, 240);
+}
+
+.main-article {
+    background-color: rgb(249, 242, 234);
+    padding: 20px;
+}
+
+.page-footer {
+    background-color: rgb(243, 199, 214);
+}
+
+p {
+    display: grid;
+    grid-template-columns: auto 1fr; 
+    gap: 10px; 
+}
+
+#gambarartikel {
+    width: 200px;
+}
